@@ -1,0 +1,49 @@
+/* VehicleDetails.css */
+.vehicle-details-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;  /* Ensures it fills the screen */
+    background-color: #f5f5f5;
+    padding: 20px;
+  }
+  
+  .vehicle-details-container {
+    width: 90%;
+    max-width: 600px;  /* ✅ Adjusts box width */
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .vehicle-image {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .vehicle-info p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  
+  .book-now-btn {
+    background: #007bff;
+    color: white;
+    font-size: 18px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .book-now-btn:hover {
+    background: #0056b3;
+  }
+  

@@ -1,0 +1,52 @@
+/* AddVehicle.css */
+
+.add-vehicle-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Enables vertical scrolling */
+    max-height: 90vh; /* Limits height to viewport height */
+}
+
+.vehicle-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vehicle-form input,
+.vehicle-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+.submit-btn, .cancel-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.cancel-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Enable full-page scrolling */
+body {
+    overflow-y: auto; /* Ensures page scrolls */
+}

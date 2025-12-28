@@ -1,0 +1,247 @@
+/* Vehicles.css */
+.vehicles-container {
+    padding: 20px;
+    width: 100%;
+  }
+
+  .vehicles-container h2 {
+    margin-bottom: 25px;
+    color: #333;
+  }
+  
+  .vehicles-layout {
+    display: flex;
+    gap: 25px;
+  }
+  
+  /* Filters Sidebar */
+  .filters-sidebar {
+    width: 250px;
+    background-color: #f5f7f9;
+    border-radius: 8px;
+    padding: 20px;
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+  }
+  
+  .filters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .filters-header h3 {
+    font-size: 18px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .clear-filters-btn {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: underline;
+  }
+  
+  .filter-group {
+    margin-bottom: 16px;
+  }
+  
+  .filter-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+  }
+  
+  .filter-group select,
+  .filter-group input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  /* Vehicle Listings */
+  .vehicles-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .vehicle-card {
+    display: flex;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    background: white;
+    transition: transform 0.2s;
+  }
+  
+  .vehicle-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  .vehicle-card.unavailable {
+    opacity: 0.7;
+  }
+  
+  .vehicle-image {
+    width: 300px;
+    height: 200px;
+    position: relative;
+  }
+  
+  .vehicle-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .unavailable-badge {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    background: rgba(220, 53, 69, 0.85);
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  
+  .vehicle-details {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .vehicle-title {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: #333;
+  }
+  
+  .vehicle-rating {
+    margin-bottom: 10px;
+    color: #ffc107;
+    font-weight: 500;
+  }
+  
+  .vehicle-info {
+    margin-bottom: 15px;
+  }
+  
+  .vehicle-info p {
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #555;
+  }
+  
+  .vehicle-features h4 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #666;
+  }
+  
+  .vehicle-features ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .vehicle-features li {
+    background: #f0f3f7;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #555;
+  }
+  
+  .vehicle-actions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    width: 140px;
+    background: #f8f9fa;
+    border-left: 1px solid #e0e0e0;
+  }
+  
+  .view-details-btn,
+  .book-now-btn {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    text-align: center;
+    transition: all 0.2s;
+  }
+  
+  .view-details-btn {
+    background: white;
+    border: 1px solid #007bff;
+    color: #007bff;
+  }
+  
+  .view-details-btn:hover {
+    background: #f0f7ff;
+  }
+  
+  .book-now-btn {
+    background: #007bff;
+    border: 1px solid #007bff;
+    color: white;
+  }
+  
+  .book-now-btn:hover {
+    background: #0069d9;
+  }
+  
+  .book-now-btn:disabled {
+    background: #6c757d;
+    border-color: #6c757d;
+    cursor: not-allowed;
+  }
+  
+  .loading-spinner {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+  }
+  
+  .no-results {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+  }
+  
+  .no-results h3 {
+    margin-bottom: 10px;
+    color: #555;
+  }
+  
+  .no-results p {
+    margin-bottom: 20px;
+    color: #777;
+  }

@@ -1,0 +1,100 @@
+.otp-container {
+  width: 100%;
+  max-width: 430px;
+  margin: auto;
+  padding: 2.5rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.otp-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.otp-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #555;
+  text-align: left;
+}
+
+.otp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.otp-input {
+  width: 100%;
+  padding: 0.875rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+  background-color: #f9f9f9;
+}
+
+.otp-input:focus {
+  border-color: #1976d2; /* Blue from your dashboard */
+}
+
+.otp-button {
+  width: 100%;
+  padding: 0.875rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #4CAF50; /* Green from your login button */
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.otp-button:hover {
+  background: #45a049;
+}
+
+.otp-verification-container {
+  margin-top: 1rem;
+}
+
+.blue-action-button {
+  background-color: #1976d2; /* Blue from your dashboard buttons */
+  color: white;
+}
+
+.blue-action-button:hover {
+  background-color: #1565c0;
+}
+
+.otp-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: linear-gradient(to bottom right, rgba(240, 240, 240, 0.05), rgba(200, 200, 200, 0.1));
+  z-index: -1;
+  border-radius: 0.75rem;
+}
+
+.page-background {
+  background-color: #f5f5f5; /* Light gray background like your screenshots */
+}
+
+/* For dark blue sidebar styling */
+.sidebar {
+  background-color: #1a237e; /* Dark blue from dashboard */
+  color: white;
+}
